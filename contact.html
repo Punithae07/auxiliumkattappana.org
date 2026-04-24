@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Auxilium School Kattappana | Academic Excellence</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;600&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-fixed-variant": "#842500",
+                        "outline-variant": "#c3c6d0",
+                        "tertiary-fixed": "#d5e3ff",
+                        "surface-variant": "#e1e3e4",
+                        "error": "#ba1a1a",
+                        "background": "#f8f9fa",
+                        "on-error": "#ffffff",
+                        "on-primary-container": "#81a6d7",
+                        "surface-container-highest": "#e1e3e4",
+                        "secondary-fixed-dim": "#ffb59e",
+                        "on-surface": "#191c1d",
+                        "on-primary": "#ffffff",
+                        "secondary-container": "#ff642d",
+                        "tertiary-fixed-dim": "#a6c8ff",
+                        "secondary-fixed": "#ffdbd0",
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-tertiary-fixed": "#001c3b",
+                        "surface-container-low": "#f3f4f5",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#3a608d",
+                        "secondary": "#f15a24",
+                        "on-primary-fixed": "#001c38",
+                        "inverse-primary": "#a4c9fc",
+                        "on-background": "#191c1d",
+                        "tertiary-container": "#0d3b66",
+                        "on-tertiary-container": "#73a5ee",
+                        "primary-fixed-dim": "#a4c9fc",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-container": "#5a1600",
+                        "on-primary-fixed-variant": "#204874",
+                        "outline": "#737780",
+                        "surface": "#f8f9fa",
+                        "surface-bright": "#f8f9fa",
+                        "surface-container-high": "#e7e8e9",
+                        "primary": "#0d3b66",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-container": "#0d3b66",
+                        "surface-container": "#edeeef",
+                        "on-error-container": "#93000a",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#d3e4ff",
+                        "on-tertiary-fixed-variant": "#004787",
+                        "surface-dim": "#d9dadb",
+                        "inverse-surface": "#2e3132",
+                        "on-surface-variant": "#42474f",
+                        "on-secondary-fixed": "#3a0b00",
+                        "tertiary": "#00244a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-gap": "80px",
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "unit": "8px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "headline-lg": ["Manrope"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Manrope"],
+                        "label-md": ["Inter"],
+                        "headline-xl": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.3", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "1.4", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-xl": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800" }]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+
+<body class="bg-background font-body-md text-on-background">
+    <!-- Utility Bar -->
+    <div class="bg-primary-container text-white py-2 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row md:justify-between md:items-center text-label-md font-label-md gap-3 md:gap-0">
+            <div class="flex flex-col sm:flex-row gap-2 sm:gap-6 text-xs sm:text-base">
+                <span class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-sm">mail</span> <span class="break-all">auxikatta@gmail.com</span>
+                </span>
+                <span class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-sm">call</span> +91 98959 72377
+                </span>
+            </div>
+            <div class="flex gap-4">
+                <a class="hover:text-secondary-fixed transition-colors text-xs sm:text-base" href="#">Calendar</a>
+                <a class="hover:text-secondary-fixed transition-colors text-xs sm:text-base" href="#">News</a>
+            </div>
+        </div>
+    </div>
+    <!-- Top Navigation Bar -->
+    <header class="bg-white sticky top-0 z-50 shadow-sm border-b border-slate-100">
+        <nav class="max-w-7xl mx-auto flex justify-between items-center px-4 sm:px-6 py-2 sm:py-4">
+            <div class="flex items-center gap-2 sm:gap-3 flex-shrink-0">
+                <img src="assets/logo01.jpg" alt="Auxilium Kattappana Logo" class="w-32 sm:w-48 md:w-60 h-10 sm:h-16 md:h-20">
+            </div>
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center gap-8">
+                <a class="text-secondary font-headline-md text-sm font-bold border-b-2 border-secondary pb-1"
+                    href="#">Home</a>
+                <!-- About Us with Submenu -->
+                <div class="relative group">
+                    <a class="text-primary font-headline-md text-sm font-semibold hover:text-secondary transition-all flex items-center gap-1"
+                        href="#">About Us <span class="material-symbols-outlined text-xs">expand_more</span></a>
+                    <div class="absolute left-0 mt-0 w-48 bg-white shadow-lg rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-10">
+                        <a href="#" class="block px-4 py-3 text-primary hover:bg-secondary hover:text-white rounded-t-lg transition-colors">School History</a>
+                        <a href="#" class="block px-4 py-3 text-primary hover:bg-secondary hover:text-white transition-colors">Vision & Mission</a>
+                        <a href="#" class="block px-4 py-3 text-primary hover:bg-secondary hover:text-white transition-colors">Infrastructure</a>
+                        <a href="#" class="block px-4 py-3 text-primary hover:bg-secondary hover:text-white rounded-b-lg transition-colors">Our Team</a>
+                    </div>
+                </div>
+                <a class="text-primary font-headline-md text-sm font-semibold hover:text-secondary transition-all"
+                    href="#">Management</a>
+                <a class="text-primary font-headline-md text-sm font-semibold hover:text-secondary transition-all"
+                    href="#">Academics</a>
+                <a class="text-primary font-headline-md text-sm font-semibold hover:text-secondary transition-all"
+                    href="#">Faculty</a>
+                <a class="text-primary font-headline-md text-sm font-semibold hover:text-secondary transition-all"
+                    href="#">Student</a>
+                <a class="text-primary font-headline-md text-sm font-semibold hover:text-secondary transition-all"
+                    href="#">Gallery</a>
+                <a class="text-primary font-headline-md text-sm font-semibold hover:text-secondary transition-all"
+                    href="#">Contact</a>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <button id="mobile-menu-btn" class="lg:hidden text-primary">
+                <span class="material-symbols-outlined text-2xl">menu</span>
+            </button>
+            <div class="gap-3 hidden lg:flex flex-shrink-0 lg:hidden">
+                <button
+                    class="bg-secondary text-white px-4 sm:px-6 py-2.5 rounded-lg font-headline-md text-sm font-bold shadow-md hover:opacity-90 active:scale-95 transition-all whitespace-nowrap">
+                    Parent Login
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 max-h-[calc(100vh-140px)] overflow-y-auto">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 space-y-2">
+                <a class="block text-secondary font-headline-md text-sm font-bold py-2 border-b-2 border-secondary" href="#">Home</a>
+                <div>
+                    <button id="about-toggle" class="w-full text-left text-primary font-headline-md text-sm font-semibold py-2 hover:text-secondary transition-all flex items-center justify-between">
+                        About Us <span class="material-symbols-outlined">expand_more</span>
+                    </button>
+                    <div id="about-submenu" class="hidden pl-4 space-y-1 mt-2 border-l-2 border-secondary">
+                        <a href="#" class="block text-primary text-sm py-1.5 hover:text-secondary transition-colors">School History</a>
+                        <a href="#" class="block text-primary text-sm py-1.5 hover:text-secondary transition-colors">Vision & Mission</a>
+                        <a href="#" class="block text-primary text-sm py-1.5 hover:text-secondary transition-colors">Infrastructure</a>
+                        <a href="#" class="block text-primary text-sm py-1.5 hover:text-secondary transition-colors">Our Team</a>
+                    </div>
+                </div>
+                <a class="block text-primary font-headline-md text-sm font-semibold py-2 hover:text-secondary transition-all" href="#">Management</a>
+                <a class="block text-primary font-headline-md text-sm font-semibold py-2 hover:text-secondary transition-all" href="#">Academics</a>
+                <a class="block text-primary font-headline-md text-sm font-semibold py-2 hover:text-secondary transition-all" href="#">Faculty</a>
+                <a class="block text-primary font-headline-md text-sm font-semibold py-2 hover:text-secondary transition-all" href="#">Student</a>
+                <a class="block text-primary font-headline-md text-sm font-semibold py-2 hover:text-secondary transition-all" href="#">Gallery</a>
+                <a class="block text-primary font-headline-md text-sm font-semibold py-2 hover:text-secondary transition-all" href="#">Contact</a>
+                <button
+                    class="w-full bg-secondary text-white px-4 sm:px-6 py-2.5 rounded-lg font-headline-md text-sm font-bold shadow-md hover:opacity-90 transition-all mt-3">
+                    Parent Login
+                </button>
+            </div>
+        </div>
+    </header>
+    <!-- Hero Header -->
+    <section class="relative py-20 bg-primary overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div
+                class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_50%_50%,#81a6d7_0%,transparent_50%)]">
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-8 relative z-10 text-center">
+            <h1 class="font-headline-xl text-headline-xl text-white mb-4 text-2xl sm:text-4xl md:text-5xl">Get in Touch</h1>
+            <nav class="flex items-center justify-center space-x-2 text-label-md font-label-md text-outline flex-wrap gap-2">
+                <a class="hover:text-white transition-colors text-xs sm:text-sm" href="#">Home</a>
+                <span class="material-symbols-outlined text-sm">chevron_right</span>
+                <span class="text-white font-bold text-xs sm:text-sm">Contact Us</span>
+            </nav>
+        </div>
+    </section>
+    <!-- Main Content Area -->
+    <main class="max-w-7xl mx-auto px-8 py-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+            <!-- Left Column: Contact Form -->
+            <div
+                class="lg:col-span-7 bg-white p-10 rounded-xl shadow-[0px_4px_20px_rgba(13,59,102,0.05)] border border-slate-50">
+                <h2 class="font-headline-lg text-headline-lg text-primary mb-8">Send us a message</h2>
+                <form class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="font-label-md text-label-md text-on-surface-variant block">Full Name</label>
+                            <input
+                                class="w-full px-4 py-3 rounded-lg border border-outline-variant focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-all outline-none"
+                                placeholder="Enter your name" type="text" />
+                        </div>
+                        <div class="space-y-2">
+                            <label class="font-label-md text-label-md text-on-surface-variant block">Email
+                                Address</label>
+                            <input
+                                class="w-full px-4 py-3 rounded-lg border border-outline-variant focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-all outline-none"
+                                placeholder="name@example.com" type="email" />
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="font-label-md text-label-md text-on-surface-variant block">Subject</label>
+                        <input
+                            class="w-full px-4 py-3 rounded-lg border border-outline-variant focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-all outline-none"
+                            placeholder="How can we help?" type="text" />
+                    </div>
+                    <div class="space-y-2">
+                        <label class="font-label-md text-label-md text-on-surface-variant block">Message</label>
+                        <textarea
+                            class="w-full px-4 py-3 rounded-lg border border-outline-variant focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-all outline-none"
+                            placeholder="Write your message here..." rows="5"></textarea>
+                    </div>
+                    <button
+                        class="w-full md:w-auto bg-secondary-container text-on-secondary-container px-8 py-4 rounded-lg font-bold text-lg hover:opacity-90 transition-all shadow-lg shadow-secondary-container/20"
+                        type="submit">
+                        Submit Message
+                    </button>
+                </form>
+            </div>
+            <!-- Right Column: School Details -->
+            <div class="lg:col-span-5 space-y-8">
+                <div class="bg-primary-container text-white p-10 rounded-xl shadow-xl overflow-hidden relative">
+                    <div class="absolute top-0 right-0 -m-8 opacity-10">
+                        <span class="material-symbols-outlined text-[120px]">school</span>
+                    </div>
+                    <h3 class="font-headline-md text-headline-md mb-8">Contact Information</h3>
+                    <div class="space-y-8 relative z-10">
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-white/10 p-3 rounded-lg">
+                                <span class="material-symbols-outlined text-white"
+                                    data-icon="location_on">location_on</span>
+                            </div>
+                            <div>
+                                <p class="font-label-md text-on-primary-container mb-1 uppercase tracking-wider">Address
+                                </p>
+                                <p class="font-body-md">Auxilium Hr.Sec.School, <br>Kattappana - 685 508, <br>Idukki Dist, Kerala,
+                                    South India</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-white/10 p-3 rounded-lg">
+                                <span class="material-symbols-outlined text-white" data-icon="call">call</span>
+                            </div>
+                            <div>
+                                <p class="font-label-md text-on-primary-container mb-1 uppercase tracking-wider">Phone
+                                    Number</p>
+                                <p class="font-body-md">+91 98959 72377</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="bg-white/10 p-3 rounded-lg">
+                                <span class="material-symbols-outlined text-white" data-icon="mail">mail</span>
+                            </div>
+                            <div>
+                                <p class="font-label-md text-on-primary-container mb-1 uppercase tracking-wider">Email
+                                    Address</p>
+                                <p class="font-body-md">auxikatta@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Map Section -->
+                <div
+                    class="bg-white p-4 rounded-xl shadow-[0px_4px_20px_rgba(13,59,102,0.05)] border border-slate-50 h-[300px] overflow-hidden">
+                    <div class="w-full h-full bg-surface-container-high rounded-lg relative overflow-hidden group">
+                        <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                           <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3932.19525957016!2d77.10530137407478!3d9.749521777296543!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b07a964ffffffff%3A0x7e244e66e43727fb!2sAuxilium%20School!5e0!3m2!1sen!2sin!4v1777016085563!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-secondary text-white pt-12 md:pt-20 pb-6 md:pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 lg:gap-12 mb-10 md:mb-16">
+            <!-- About -->
+            <div class="space-y-4 md:space-y-6">
+                <div class="flex items-center gap-2 md:gap-3">
+                    <img src="assets/logo.png" class="w-14 h-12 md:w-16 md:h-14 rounded-2xl" alt="Auxilium School Logo">
+                </div>
+                <p class="text-white/90 font-body-md leading-relaxed text-sm md:text-base">
+                    Auxilium School was founded in 1997 by the Daughters of Mary Help of all commonly known as the Salesian Sisters of Don Bosco. It is a minority institution established and administered by them primarily for the education of the Catholic Community.
+                </p>
+            </div>
+            <!-- Visitor Counter -->
+            <div class="space-y-4 md:space-y-6">
+                <h4 class="text-lg md:text-2xl font-bold border-b border-white/20 pb-2">Visitor Counter</h4>
+                <div class="flex gap-1 flex-wrap">
+                    <span
+                        class="bg-primary-container px-2 md:px-3 py-1 md:py-2 rounded font-mono font-bold text-lg md:text-2xl shadow-inner">0</span>
+                    <span
+                        class="bg-primary-container px-2 md:px-3 py-1 md:py-2 rounded font-mono font-bold text-lg md:text-2xl shadow-inner">4</span>
+                    <span
+                        class="bg-primary-container px-2 md:px-3 py-1 md:py-2 rounded font-mono font-bold text-lg md:text-2xl shadow-inner">8</span>
+                    <span
+                        class="bg-primary-container px-2 md:px-3 py-1 md:py-2 rounded font-mono font-bold text-lg md:text-2xl shadow-inner">3</span>
+                    <span
+                        class="bg-primary-container px-2 md:px-3 py-1 md:py-2 rounded font-mono font-bold text-lg md:text-2xl shadow-inner">2</span>
+                    <span
+                        class="bg-primary-container px-2 md:px-3 py-1 md:py-2 rounded font-mono font-bold text-lg md:text-2xl shadow-inner">1</span>
+                </div>
+                <p class="text-white/80 text-xs md:text-sm">Total online visitors since 2024</p>
+            </div>
+            <!-- Quick Links -->
+            <div class="space-y-4 md:space-y-6">
+                <h4 class="text-lg md:text-2xl font-bold border-b border-white/20 pb-2">Quick Links</h4>
+                <ul class="space-y-2 md:space-y-3 font-body-md text-sm md:text-base">
+                    <li><a class="hover:translate-x-1 transition-transform inline-block opacity-90 hover:opacity-100"
+                            href="#">Admissions 2025</a></li>
+                    <li><a class="hover:translate-x-1 transition-transform inline-block opacity-90 hover:opacity-100"
+                            href="#">School Prospectus</a></li>
+                    <li><a class="hover:translate-x-1 transition-transform inline-block opacity-90 hover:opacity-100"
+                            href="#">Mandatory Disclosures</a></li>
+                    <li><a class="hover:translate-x-1 transition-transform inline-block opacity-90 hover:opacity-100"
+                            href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <!-- Contact Us -->
+            <div class="space-y-4 md:space-y-6">
+                <h4 class="text-lg md:text-2xl font-bold border-b border-white/20 pb-2">Contact Us</h4>
+                <div class="space-y-3 md:space-y-4 text-sm md:text-base">
+                    <div class="flex gap-3 md:gap-4">
+                        <span class="material-symbols-outlined shrink-0 text-base md:text-xl">location_on</span>
+                        <span class="font-body-md opacity-90 text-xs md:text-sm">Auxilium School, Kattappana South P.O, Idukki District, Kerala - 685515</span>
+                    </div>
+                    <div class="flex gap-3 md:gap-4">
+                        <span class="material-symbols-outlined shrink-0 text-base md:text-xl">call</span>
+                        <span class="font-body-md opacity-90 text-xs md:text-sm">+91 98959 72377</span>
+                    </div>
+                    <div class="flex gap-3 md:gap-4">
+                        <span class="material-symbols-outlined shrink-0 text-base md:text-xl">mail</span>
+                        <span class="font-body-md opacity-90 text-xs md:text-sm break-all">auxiliumkts@gmail.com</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-6 md:pt-8 border-t border-white/20 text-center">
+            <p class="font-label-md text-xs md:text-sm opacity-80">© 2026 Auxilum School Kattappana. All rights reserved by <a href="https://boscosofttech.com/" class="hover:underline">Boscosoft</a>.</p>
+        </div>
+    </footer>
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const aboutToggle = document.getElementById('about-toggle');
+        const aboutSubmenu = document.getElementById('about-submenu');
+
+        mobileMenuBtn.addEventListener('click', function() {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        aboutToggle.addEventListener('click', function() {
+            aboutSubmenu.classList.toggle('hidden');
+            const icon = this.querySelector('.material-symbols-outlined');
+            icon.style.transform = aboutSubmenu.classList.contains('hidden') ? 'rotate(0deg)' : 'rotate(180deg)';
+            icon.style.transition = 'transform 0.3s ease';
+        });
+
+        // Close mobile menu when a link is clicked
+        const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+        mobileMenuLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+
+</html>
